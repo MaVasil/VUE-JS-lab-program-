@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Example: v-for</h1>
+
+<div id="app">
+  <ol>
+    <li v-for="x in myDiet">{{ x }}</li>
+  </ol>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script>
+const app = Vue.createApp({
+  data() {
+    return {
+      myDiet: [
+        'Coffee',
+        'Idly',
+        'Cake',
+        'Soup',
+        'Fish',
+        'Pizza',
+        'Rice'
+      ]
+    }
+  }
+})
+
+app.mount('#app')
+</script>
+
+</body>
+</html>

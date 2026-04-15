@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>'v-bind' Image Source Example</h1>
+
+<div id="app">
+  <p>
+    The browser finds the 'src' attribute value from the Vue instance
+    using 'v-bind'.
+  </p>
+
+  <img v-bind:src="url">
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script>
+const app = Vue.createApp({
+  data() {
+    return {
+      url: "img3.jpg"
+    }
+  }
+})
+
+app.mount('#app')
+</script>
+
+</body>
+</html>

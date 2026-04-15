@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Example: Two-way Binding</h1>
+
+<div id="app">
+  <input type="text" v-model="inpText">
+  <p>inpText value: "{{ inpText }}"</p>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script>
+const app = Vue.createApp({
+  data() {
+    return {
+      inpText: 'Vasil cbit'
+    }
+  }
+})
+
+app.mount('#app')
+</script>
+
+</body>
+</html>

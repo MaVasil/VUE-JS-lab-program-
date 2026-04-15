@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="app"></div>
+
+<template id="my-template">
+  <div>
+    <h1>{{ message }}</h1>
+    <button @click="changeMessage">Change</button>
+  </div>
+</template>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script>
+Vue.createApp({
+  template: '#my-template',
+  data() {
+    return {
+      message: 'Hello Vue'
+    }
+  },
+  methods: {
+    changeMessage() {
+      this.message = 'Message Changed'
+    }
+  }
+}).mount('#app')
+</script>
+
+</body>
+</html>

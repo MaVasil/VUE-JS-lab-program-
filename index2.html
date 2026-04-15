@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>'template' Example</h1>
+<div id="app"></div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script>
+Vue.createApp({
+  template: `
+    <h1>{{ message }}</h1>
+    <p>This is a second line of HTML code, inside backtick quotes</p>
+  `,
+  data() {
+    return {
+      message: "Hello World!"
+    }
+  }
+}).mount('#app')
+</script>
+
+</body>
+</html>

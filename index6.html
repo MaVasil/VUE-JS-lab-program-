@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Example with 'v-if' and 'v-else'</h1>
+
+<div id="app">
+  <p v-if="kurtiInStock">in stock</p>
+  <p v-else>out of stock</p>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script>
+const app = Vue.createApp({
+  data() {
+    return {
+      kurtiInStock: true,
+    }
+  }
+})
+
+app.mount('#app')
+</script>
+
+</body>
+</html>
